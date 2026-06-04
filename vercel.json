@@ -3,10 +3,5 @@
   "outputDirectory": "dist",
   "env": {
     "NODE_OPTIONS": "--max-old-space-size=4096"
-  },
-  "functions": {
-    "api/**": {
-      "runtime": "nodejs20.x"
-    }
   }
 }
