@@ -30,7 +30,7 @@ const COUNTRY_NAMES: Record<string, string> = {
   SE:'Sweden',NO:'Norway',DK:'Denmark',NL:'Netherlands',BE:'Belgium',CH:'Switzerland',
   AT:'Austria',PL:'Poland',PT:'Portugal',GR:'Greece',TR:'Turkey',TH:'Thailand',
   VN:'Vietnam',ID:'Indonesia',PH:'Philippines',MY:'Malaysia',SG:'Singapore',
-  NZ:'New Zealand',SA:'Saudi Arabia',AE:'UAE',IL:'Israel',CO:'Colomba',
+  NZ:'New Zealand',SA:'Saudi Arabia',AE:'UAE',IL:'Israel',CO:'Colombia',
   CL:'Chile',PE:'Peru',UA:'Ukraine',RO:'Romania',CZ:'Czech Republic',
   HU:'Hungary',FI:'Finland',IE:'Ireland',HR:'Croatia',BG:'Bulgaria',
 };
